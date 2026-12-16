@@ -1,16 +1,17 @@
-## Hi there 👋
+## A few tabs open. 💭
 
-<!--
-**Undefined6799/Undefined6799** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curious generalist. Learning by making things—and occasionally
+making things harder than they need to be.
 
-Here are some ideas to get you started:
+- 🔭 Building [unset.sh](https://unset.sh), with privacy and ownership in mind.
+- 🌱 Learning when to keep going and when to rethink the approach.
+- 👯 Always up for learning with people who make room for each other.
+- 💬 Ask me about whatever rabbit hole I’m currently in.
+- 🪂 Skydiver. Some interests require fewer tabs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Privacy shouldn't require technical expertise.
+Your data should belong to you.
+
+---
+
+*A little savoir-faire. A few faux pas.*
