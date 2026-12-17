@@ -1,6 +1,6 @@
 ## A few tabs open. 💭
 
-Curious generalist. Learning by making things—and occasionally
+Learning by making things—and occasionally
 making things harder than they need to be.
 
 - 🔭 Building [unset.sh](https://unset.sh), with privacy and ownership in mind.
